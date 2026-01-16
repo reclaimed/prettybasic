@@ -26,6 +26,8 @@ Bugs and todo:
 * line numbers are being printed in the current INK color - there is a separate subroutine that prints the line numbers
 * control codes (ASCII 00...31) must be visible in edit mode
 
+### Compile instructions
+  * Using pasmo: `pasmo prettybasic-pasmo.asm prettybasic.rom`
 
 ### But... why?
 Mostly to read the old BASIC games. They were written in the infamous style "squeeze everything in 9999 lines" and quite hard to read due to it. Below are examples compared side by side:
